@@ -51,6 +51,8 @@ No hay cuentas, publicidad ni analítica. Tu ubicación se procesa solo en el m�
 
 La tarjeta de transporte se lee con el servicio de lectura del Consorcio Regional de Transportes de Madrid, como hace su app oficial. Para ello se envían el número de la tarjeta y sus respuestas cifradas.
 
+Política de privacidad completa: [yori-martinez.github.io/SlipTrain-showcase/privacidad](https://yori-martinez.github.io/SlipTrain-showcase/privacidad/).
+
 ## Datos y agradecimientos
 
 - Renfe Operadora: horarios de Cercanías y tiempo real, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Datos transformados; Renfe no respalda esta app.

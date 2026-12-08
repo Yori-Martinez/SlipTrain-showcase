@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · SlipTrain</title>
+<meta name="description" content="Qué datos usa SlipTrain, para qué y dónde se guardan.">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --text: #17201c; --muted: #55625c; --accent: #1d8a64; --edge: #dfe7e3; --box: #f3f7f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111614; --text: #e8efeb; --muted: #a3b0aa; --accent: #5ecfa6; --edge: #2a3731; --box: #1b2420; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 52px; height: 52px; border-radius: 12px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; }
+  h2 { font-size: 1.2rem; margin: 2.2rem 0 .6rem; }
+  p, li { color: var(--text); }
+  .meta { color: var(--muted); margin: 0 0 1.5rem; }
+  .summary { background: var(--box); border: 1px solid var(--edge); border-radius: 14px; padding: 16px 20px; }
+  .summary ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+  table { width: 100%; border-collapse: collapse; margin: .6rem 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--edge); }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); }
+  code { font-size: .9em; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="../assets/icon.png" alt="">
+  <h1>Política de privacidad de SlipTrain</h1>
+</header>
+<p class="meta">Última actualización: 8 de diciembre de 2026 · <a href="#english">English summary</a></p>
+
+<div class="summary">
+  <strong>En resumen</strong>
+  <ul>
+    <li>SlipTrain no tiene cuentas, publicidad ni analítica, y no vende ni comparte tus datos.</li>
+    <li>Tu ubicación se procesa solo en el móvil. Nunca se envía a ningún servidor.</li>
+    <li>Tus alarmas, tus ajustes y los datos de tu tarjeta se guardan solo en tu móvil.</li>
+    <li>Solo al leer la tarjeta de transporte, sus datos se envían al servicio de lectura de la Comunidad de Madrid, como hace la app oficial del Consorcio.</li>
+  </ul>
+</div>
+
+<h2>Quién es el responsable</h2>
+<p>SlipTrain es una app independiente creada por Zahir Yori Martinez Carrasco. No está afiliada al Consorcio Regional de Transportes de Madrid, a Metro de Madrid, a Renfe ni a la EMT. El autor no recibe ni guarda en ningún servidor datos personales de quienes usan la app.</p>
+
+<h2>Ubicación</h2>
+<p>SlipTrain usa la ubicación precisa del móvil, también en segundo plano («Permitir siempre»), para una sola cosa: seguir tu viaje con la pantalla apagada y avisarte antes de tu parada o de un transbordo. También la usa para saber desde qué parada o estación sales cuando pides una ruta.</p>
+<p>Solo se usa durante un viaje y, con tus alarmas recurrentes, en el rato de cada salida programada (unos 15 minutos antes y después), para detectar que has empezado el trayecto. La ubicación se procesa únicamente en el móvil. No se envía al autor ni a ningún tercero, no se guarda un historial de tus trayectos y se deja de usar cuando el viaje termina. Puedes retirar el permiso en cualquier momento desde los ajustes de Android; entonces el aviso solo podrá estimar la llegada con los horarios.</p>
+
+<h2>Tarjeta Transporte Público (NFC)</h2>
+<p>Si usas la pestaña <em>Tarjeta</em> y acercas tu tarjeta al móvil, SlipTrain la lee por NFC con el servicio de lectura de la Comunidad de Madrid (<code>latsecu.comunidad.madrid</code>), el mismo intercambio que hace la app oficial del Consorcio. Para ello se envían, cifradas en tránsito (HTTPS):</p>
+<ul>
+  <li>las respuestas de la tarjeta a las órdenes de lectura, que incluyen su número de serie y su contenido;</li>
+  <li>el idioma y la zona horaria, y la versión de SlipTrain.</li>
+</ul>
+<p>El servicio devuelve el abono cargado, sus fechas, la zona y tus perfiles (por ejemplo, Joven). SlipTrain nunca pide modificar la tarjeta. El resultado se guarda solo en tu móvil y puedes borrarlo con <em>Borrar los datos de la tarjeta</em>. El tratamiento que haga ese servicio se rige por las condiciones de la Comunidad de Madrid y del Consorcio. Esta función es opcional: si no lees ninguna tarjeta, no se envía nada.</p>
+
+<h2>Horarios y tiempo real</h2>
+<p>Para calcular rutas y avisos, la app descarga datos públicos de transporte de estos servicios:</p>
+<table>
+  <tr><th>Servicio</th><th>Para qué</th></tr>
+  <tr><td>Renfe (<code>ssl.renfe.com</code>, <code>gtfsrt.renfe.com</code>)</td><td>Horarios de Cercanías, retrasos, cancelaciones e incidencias</td></tr>
+  <tr><td>Consorcio Regional de Transportes de Madrid (<code>crtm.maps.arcgis.com</code>)</td><td>Red y tiempos de Metro</td></tr>
+  <tr><td>Metro de Madrid (<code>serviciosapp.metromadrid.es</code>)</td><td>Próximos trenes en algunas estaciones</td></tr>
+</table>
+<p>Estas consultas no incluyen tu ubicación ni ningún dato tuyo. Como cualquier conexión a internet, esos servidores ven la dirección IP del móvil. Los datos de autobuses de la EMT y del Consorcio vienen incluidos en la app y no se descargan.</p>
+
+<h2>Lo que se guarda en el móvil</h2>
+<p>Tus alarmas recurrentes, tus ajustes (tono, volumen, avisos), el último viaje y la última tarjeta leída se guardan en el almacenamiento privado de la app. Las copias de seguridad de Android están desactivadas para estos datos. Todo se borra al desinstalar la app o al borrar sus datos desde los ajustes de Android.</p>
+
+<h2>Permisos</h2>
+<table>
+  <tr><th>Permiso</th><th>Para qué</th></tr>
+  <tr><td>Ubicación precisa y en segundo plano</td><td>Seguir el viaje y avisarte a tiempo, también con la pantalla apagada</td></tr>
+  <tr><td>Notificaciones</td><td>Mostrar el aviso, el viaje en curso y los recordatorios</td></tr>
+  <tr><td>Alarmas exactas</td><td>Que el aviso suene a su hora aunque el móvil esté en reposo</td></tr>
+  <tr><td>Servicio en primer plano</td><td>Mantener el seguimiento y el sonido de la alarma mientras viajas</td></tr>
+  <tr><td>NFC</td><td>Leer la Tarjeta Transporte Público</td></tr>
+  <tr><td>Internet</td><td>Descargar horarios y leer la tarjeta</td></tr>
+  <tr><td>Iniciar al arrancar el móvil</td><td>Volver a programar tus alarmas recurrentes tras reiniciar</td></tr>
+</table>
+
+<h2>Menores</h2>
+<p>SlipTrain no está dirigida a menores de 13 años.</p>
+
+<h2>Tus derechos y contacto</h2>
+<p>Como el autor no guarda datos tuyos, no hay datos que consultar, corregir o borrar en ningún servidor: todo está en tu móvil y bajo tu control. Para cualquier duda sobre privacidad puedes escribir al correo de contacto que figura en la ficha de SlipTrain en Google Play o abrir una incidencia en <a href="https://github.com/Yori-Martinez/SlipTrain-showcase/issues">github.com/Yori-Martinez/SlipTrain-showcase</a>.</p>
+
+<h2>Cambios en esta política</h2>
+<p>Si SlipTrain empieza a usar datos de otra forma, esta página se actualizará y cambiará su fecha de actualización antes de que lo haga la app.</p>
+
+<h2 id="english">English summary</h2>
+<p>SlipTrain has no accounts, ads or analytics and does not sell or share your data. Your precise location, including in the background, is processed only on your phone to track your trip and wake you before your stop; it is never sent anywhere. Alarms, settings and the last card read stay on your phone, with Android backups disabled. Only when you read your transport card via NFC are the card's responses (including its serial number) sent over HTTPS to the Comunidad de Madrid's card-reading service, as the official app does. Public timetables are downloaded from Renfe, the Consorcio and Metro de Madrid without any personal data. Contact: the support email on the Google Play listing or the issues page linked above.</p>
+
+<footer>© 2026 Zahir Yori Martinez Carrasco · <a href="../">SlipTrain</a></footer>
+</main>
+</body>
+</html>
